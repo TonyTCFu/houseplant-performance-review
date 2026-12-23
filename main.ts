@@ -8,7 +8,8 @@ const LIMIT = 200;
 // exact 11:47 watering after 19 days in Lisbon and the $34.99 LED that
 // was never plugged in. The plant has already acted — it accepted
 // Priya's windowsill — so the review ends with the verdict, not a plea:
-// "Replace manager."
+// "Replace manager." Gate: one line, 1-200 chars, UTF-8, no trailing
+// newline; the named manager and the replacement verdict carry the gag.
 const ENTRY =
   "Marcus — Does Not Meet Expectations. Watered 11:47 after 19 days in Lisbon; $34.99 LED never plugged in. Accepted Priya's windowsill. Replace manager.";
 
